@@ -1,0 +1,2 @@
+# Newazerothcore
+A new azerothcore
